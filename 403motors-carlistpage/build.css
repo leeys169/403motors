@@ -1,0 +1,295 @@
+@charset "utf-8";
+
+.site-header{
+    border-bottom: 1px solid #333;
+}
+
+section .wrap{
+    width: 80%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+section .wrap .back-btn{
+    margin-bottom: 20px;
+    color: #bbb;
+}
+section .wrap .back-btn span i{
+    margin-right: 5px;
+}
+section .wrap .likesview{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    color: #767676;
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+section .wrap .likesview .fa-heart{
+    color: #ff6d00;
+}
+section .wrap .cars_model{
+    font-size: 60px;
+    font-weight: 400;
+    color: #eee;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+section .wrap .model_img img{
+    display: block;
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+section .wrap .label-border{
+    border-left: 3px solid #ff6d00;
+    padding-left: 15px;
+    font-size: 21px;
+    font-weight: 400;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+/* 드롭다운 영역 ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ*/
+section .wrap .dropdown-wrap{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+section .wrap .dropdown-wrap .dropdown-box{
+    flex: 1;
+}
+section .wrap .dropdown-wrap .dropdown-box select{
+    width: 100%;
+    border: 1px solid #333;
+    padding: 15px;
+    font-size: 16px;
+    color: #bbb;
+    background: #222;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+section .wrap .dropdown-wrap .dropdown-box select:hover,
+section .wrap .dropdown-wrap .dropdown-box select:focus{
+    border-color: #ff6d00;
+}
+
+/* 패키지 옵션 영역 ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ*/
+section .wrap .package-wrap{
+    margin-bottom: 80px;
+}
+section .wrap .card-grid .option-item input{
+    accent-color: #ff6d00;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+section .wrap .card-grid .option-item{
+    user-select: none;
+}
+
+/* 카드 그리드 공통 ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ*/
+section .wrap .card-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* 카드 컨텐츠 스타일  ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ*/
+section .wrap .card-grid .option-item .card-content{
+    border: 1px solid #333;
+    padding: 30px;
+    height: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+section .wrap .card-grid .option-item:hover .card-content{
+    border-color: #777;
+    background-color: #222;
+}
+
+section .wrap .card-grid .option-item .card-content:has(input:checked){
+    border-color: #ff6d00;
+    background-color: #1a1100;
+}
+
+/* 내부 텍스트 레이아웃 */
+section .wrap .card-grid .option-item .card-content .text-wrap{
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+section .wrap .card-grid .option-item .card-content h4{
+    font-size: 18px;
+    color: #bbb;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+section .wrap .card-grid .option-item .card-content .price{
+    font-size: 16px;
+    color: #ff6d00;
+    font-weight: 400;
+}
+section .wrap .card-grid .option-item .card-content .option-text{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    font-size: 14px;
+    color: #767676;
+    line-height: 1.4;
+}
+
+/* 상세 옵션 영역ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ */
+section .wrap .option-wrap{
+    margin-bottom: 50px;
+}
+
+/* 선택된 태그 표시 영역ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ */
+section .wrap .option-wrap .option-box .selected-tags{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #333;
+    min-height: 66px;
+}
+section .wrap .option-wrap .option-box .selected-tags p{
+    color: #767676;
+    font-size: 14px;
+}
+
+/* 탭 메뉴 ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ*/
+section .wrap .option-wrap .option-box .option-tabmenu .option-menu{
+    display: flex;
+    border-bottom: 1px solid #333;
+    margin-bottom: 30px;
+}
+section .wrap .option-wrap .option-box .option-tabmenu .option-menu li{
+    padding: 15px 30px;
+    font-size: 18px;
+    color: #767676;
+    cursor: pointer;
+    transition: all 0.3s;
+    position: relative;
+}
+section .wrap .option-wrap .option-box .option-tabmenu .option-menu li.on{
+    color: #fff;
+    font-weight: 400;
+}
+section .wrap .option-wrap .option-box .option-tabmenu .option-menu li.on::after{
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #ff6d00;
+}
+
+/* 탭 컨텐츠ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ */
+section .wrap .option-wrap .option-box .option-tabmenu .taboption > li{
+    display: none;
+}
+section .wrap .option-wrap .option-box .option-tabmenu .taboption > li.on{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* 탭 메뉴 내부 선택 박스 ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ */
+section .wrap .option-wrap .option-box .option-tabmenu .taboption .choice-box{
+    border: 1px solid #333;
+    padding: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 120px;
+}
+section .wrap .option-wrap .option-box .option-tabmenu .taboption .choice-box:hover{
+    border-color: #767676;
+    background: #222;
+}
+section .wrap .option-wrap .option-box .option-tabmenu .taboption .choice-box:has(input:checked){
+    border-color: #ff6d00;
+    background-color: #1a1100;
+}
+section .wrap .option-wrap .option-box .option-tabmenu .taboption .choice-box .choice-header{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+section .wrap .option-wrap .option-box .option-tabmenu .taboption .choice-box .choice-header input{
+    margin-top: 5px;
+    transform: scale(1.2);
+    accent-color: #ff6d00;
+}
+section .wrap .option-wrap .option-box .option-tabmenu .taboption .choice-box .choice-header p{
+    font-size: 16px;
+    color: #bbb;
+    word-break: keep-all;
+}
+section .wrap .option-wrap .option-box .option-tabmenu .taboption .choice-box .choice-price{
+    font-size: 15px;
+    color: #767676;
+    text-align: right;
+}
+
+/* 총금액 고정 바 ㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ*/
+.total-price-bar{
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(17, 17, 17, 0.95);
+    border-top: 1px solid #ff6d00;
+    padding: 30px 0;
+    margin-top: 50px;
+    backdrop-filter: blur(10px);
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.total-price-bar .price-info{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.total-price-bar .price-info .price-label{
+    font-size: 16px;
+    color: #767676;
+}
+.total-price-bar .price-info .final-price{
+    font-size: 36px;
+    font-weight: 500;
+    color: #fff;
+    letter-spacing: 0;
+}
+.total-price-bar .price-info .final-price span{
+    font-size: 20px;
+    font-weight: 400;
+    margin-left: 5px;
+}
+.total-price-bar .submit-btn{
+    background-color: #ff6d00;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    padding: 15px 40px;
+    transition: all 0.3s;
+}
+.total-price-bar .submit-btn:hover{
+    background-color: #b94d00;
+}

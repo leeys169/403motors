@@ -1,0 +1,574 @@
+@charset "utf-8";
+
+
+.site-header{
+border-bottom: 1px solid #bbbbbb5d;
+}
+/* =============================== CHAPTER 1 =============================== */
+/* 공통 */
+.chapter{
+    width: 100%;
+    min-height: 100vh;
+    background: #111111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* padding-top: 65px;  */ 
+}
+
+.chapter-inner{
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+}
+
+/* ------------------ 설명 텍스트 ------------------ */
+#chapter-1 .chapter-inner .chapter-desc{
+    margin-bottom: 40px;
+}
+
+#chapter-1 .chapter-inner .chapter-desc .chapter-title{
+    font-size: 45px;
+    font-weight: 500;
+    /* color: #bbbbbb; */
+    color: #fff;
+    margin-bottom: 14px;
+}
+
+#chapter-1 .chapter-inner .chapter-desc .chapter-sub{
+    font-size: 15px;
+    color: #777;
+    letter-spacing: 0;
+}
+
+/* ------------------ 검색 박스 ------------------ */
+#chapter-1 .chapter-inner .chapter-search-box{
+    position: relative;
+    width: 520px;
+    margin: 0 auto;
+    background: #e6e6e6;
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+}
+
+#chapter-1 .chapter-inner .chapter-search-box .search-input{
+    width: 100%;
+    height: 52px;
+    font-size: 15px;
+    color: #777;
+}
+
+#chapter-1 .chapter-inner .chapter-search-box .search-input::placeholder{
+    color: #777;
+}
+
+/* 검색 버튼 */
+#chapter-1 .chapter-inner .chapter-search-box .search-btn{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+    transition: 0.3s;
+}
+
+#chapter-1 .chapter-inner .chapter-search-box .search-btn i{
+    font-size: 20px;
+}
+
+#chapter-1 .chapter-inner .chapter-search-box:hover .search-btn,
+#chapter-1 .chapter-inner .chapter-search-box .search-input:focus + .search-btn{
+    color: #ff6d00;
+}
+
+/* =============================== CHAPTER 2 =============================== */
+#chapter-2{
+    display: none;
+}
+
+#chapter-2 .chapter-inner{
+    max-width: 1200px;
+}
+
+/* ------------------ 결과 텍스트 ------------------ */
+#chapter-2 .chapter-inner .chapter-desc{
+    margin-bottom: 80px;
+}
+
+#chapter-2 .chapter-inner .chapter-desc .chapter-title{
+    font-size: 40px;
+    font-weight: 500;
+    color: #bbbbbb;
+}
+
+#chapter-2 .chapter-inner .chapter-desc .chapter-title .highlight{
+    color: #ff6d00;
+    font-size: 55px;
+}
+
+#chapter-2 .chapter-inner .chapter-desc .chapter-sub{
+    margin-top: 10px;
+    font-size: 20px;
+    color: #777;
+}
+
+/* ------------------ 계급도 레이아웃 ------------------ */
+#chapter-2 .chapter-inner .tier-wrap{
+    position: relative;
+    width: 100%;
+    height: 520px;
+}
+
+/* 계급도 이미지 */
+#chapter-2 .chapter-inner .tier-wrap .tier-visual{
+    width: 560px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* ------------------ 티어 리스트 ------------------ */
+#chapter-2 .chapter-inner .tier-wrap .tier-list{
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+#chapter-2 .chapter-inner .tier-wrap .tier-list .tier-item{
+    position: absolute;
+}
+
+#chapter-2 .chapter-inner .tier-wrap .tier-list .tier-item .tier-link{
+    display:inline-block;
+    color:#bbb;
+    font-size:18px;
+    transition:0.3s;
+}
+
+#chapter-2 .chapter-inner .tier-wrap .tier-list .tier-item .tier-link:hover{
+    color: #fff;
+}
+
+/* 활성 티어 */
+#chapter-2 .chapter-inner .tier-wrap .tier-list .tier-item .tier-link.is-active{
+    color: #fff;
+    font-size: 45px;
+    font-weight: 600;
+
+    animation: tierPulse 1.2s ease-in-out infinite;
+    text-shadow:
+        0 0 4px rgba(255,109,0,0.5),
+        0 0 8px rgba(255,109,0,0.4),
+        0 0 14px rgba(255,109,0,0.3);
+}
+
+@keyframes tierPulse{
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+#chapter-2 .chapter-inner .tier-wrap .tier-list .tier-item .tier-link.is-active:hover{
+    animation-play-state: paused;
+}
+
+/* 개별텍스트 위치 조정 */
+#chapter-2 .chapter-inner .tier-wrap .tier-list .t1{
+    top: -10px;
+    right: 370px;
+}
+
+#chapter-2 .chapter-inner .tier-wrap .tier-list .t2{
+    top: 90px;
+    right: 380px;
+}
+
+#chapter-2 .chapter-inner .tier-wrap .tier-list .t3{
+    top: 180px;
+    right: 350px;
+}
+
+#chapter-2 .chapter-inner .tier-wrap .tier-list .t4{
+    top: 300px;
+    right: 320px;
+}
+
+#chapter-2 .chapter-inner .tier-wrap .tier-list .t5{
+    top: 450px;
+    right: 280px;
+}
+
+/* =============================== CHAPTER 3 =============================== */
+#chapter-3{
+  display:none;              
+  padding:100px 16px 80px;
+}
+
+:root{
+  --pt: 140px;
+  --pb: 80px;
+  --bg: #111111;
+  --accent: #FF6D00;
+  --glassBg: rgba(61, 61, 61, 0.28);
+  --border: rgba(255,255,255,0.14);
+  --shadow: 0 10px 30px rgba(0,0,0,0.55);
+}
+
+#chapter-3 .section-inner{
+  width: 100%;
+  min-height: calc(100vh - var(--pt) - var(--pb));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#chapter-3 .result{
+  position: relative;
+  perspective: 1000px;
+}
+
+#chapter-3 .result-card{
+  width: 400px;
+  height: 500px;
+  position: relative;
+
+  transform-style: preserve-3d;
+  transform: translateZ(0);
+}
+
+/* 카드 내부 3D 컨테이너 */
+#chapter-3 .result-card .card-inner{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* 앞/뒤 공통 */
+#chapter-3 .result-card .card-face{
+  position: absolute;
+  border-radius: inherit;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+
+  background: var(--glassBg);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+
+  padding: 30px;
+  overflow: hidden;
+  width: 100%;
+  height: 500px;
+  border-radius: 8px;
+}
+
+/* 유리(글래스) 하이라이트 오버레이 */
+#chapter-3 .result-card .card-face::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 1;
+
+  background:
+    linear-gradient(135deg, rgba(255,255,255,0.11), rgba(255,255,255,0) 45%),
+    radial-gradient(1200px 500px at 20% 10%, rgba(255,255,255,0.10), transparent 55%);
+
+  opacity: 0.55;
+}
+
+#chapter-3 .result-card .card-front{
+  transform: rotateY(0deg);
+}
+
+#chapter-3 .result-card .card-back{
+  transform: rotateY(180deg);
+  background: var(--accent);
+  border-color: rgba(255,255,255,0.18);
+}
+
+/* 오버레이 위로 콘텐츠 올리기 */
+#chapter-3 .result-card .card-face > *{
+  position: relative;
+  z-index: 2;
+}
+
+#chapter-3 .result-card .card-back img{
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  padding: 30px;
+  transform: translate(-50%);
+}
+
+#chapter-3 .result-card h3{
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--accent);
+  align-self: stretch;
+  margin-top: 20px;
+  margin-left: 12px;
+}
+
+#chapter-3 .result-text{
+  text-align: center;
+}
+
+#chapter-3 .result-text b{
+  display: block;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 10px;
+  margin-top: 15px;
+}
+
+#chapter-3 .carName{
+  font-size: 18px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.92);
+  margin-bottom: 30px;
+}
+
+#chapter-3 .result-rank-name{
+  color: var(--accent);
+}
+
+#chapter-3 .result-image{
+  width: 100%;
+  max-width: 320px;
+  height: 220px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+#chapter-3 .result-image img{
+  display: block;
+  width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+
+  filter: drop-shadow(0 18px 26px rgba(0,0,0,0.65));
+  transform: translateY(6px);
+}
+
+#chapter-3 .see-more-btn-all{
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+}
+
+#chapter-3 .result-cta,
+#chapter-3 .close-btn{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+#chapter-3 .see-more-btn{
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 140px;
+  height: 44px;
+
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: #fff;
+
+  font-size: 16px;
+  font-weight: 300;
+  text-decoration: none;
+
+  cursor: pointer;
+  overflow: hidden;
+  z-index: 1;
+
+  transition: color 0.3s ease;
+  transform: translateZ(0);
+}
+
+#chapter-3 .see-more-btn::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--accent);
+
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s ease;
+
+  z-index: -1;
+  will-change: transform;
+}
+
+#chapter-3 .see-more-btn:hover::before{
+  transform: scaleX(1);
+}
+
+/* 폰트 렌더링(원본) */
+body{
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ================== CHAPTER 4 확장 레이아웃
+
+/* 카드 + 리스트 전체 래퍼 */
+#chapter-3 .result-layout{
+  position:relative;
+  width:100%;
+  height:100%;
+}
+
+/* 카드 영역 (오른쪽 이동) */
+#chapter-3 .result-panel{
+position:absolute;
+  top:50%;
+  left:50%;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:24px;
+
+  transform: translate(-50%,-50%);
+  transition: transform .8s ease;
+}
+
+/* 리스트 영역 (초기 숨김) */
+#chapter-3 .result-list{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform: translate(-645px,-50%); /*중앙 기준 왼쪽 */
+  opacity:0;
+  transition: all .8s ease;
+}
+
+/* CH4 활성 상태 */
+#chapter-3.is-expand .result-panel{
+  /* transform: translate(280px,-50%); */
+  transform: translate(calc(-50% + 450px), -43%);
+}
+
+#chapter-3.is-expand .result-list{
+  opacity:1;
+}
+
+
+/* 9개 카드 그리드 */
+#chapter-3 .car-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+
+#chapter-3 .car-item{
+  background:#222;
+  border-radius:12px;
+  padding:16px;
+  text-align:center;
+  transition:.25s;
+}
+
+#chapter-3 .car-item:hover{
+  transform:translateY(-6px);
+  cursor: pointer;
+}
+
+#chapter-3 .car-item img{
+  width:100%;
+  height:120px;
+  object-fit:contain;
+}
+
+#chapter-3 .car-item p{
+  margin-top:10px;
+  font-size:14px;
+  color:#bbb;
+}
+
+#chapter-3 .tier-list-header{
+  margin-bottom: 28px;
+}
+
+#chapter-3 .tier-sub{
+  font-size: 12px;
+  letter-spacing: .25em;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+#chapter-3 .tier-title{
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  position:relative;
+}
+
+.tier-title::after{
+  content:'';
+  display:block;
+  width:40px;
+  height:4px;
+  background:#ff6d00;
+  margin-top:8px;
+}
+
+
+/* ---처음으로 돌아가기버튼 */
+#chapter-3 .reset-btn{
+  width:400px;
+  height:60px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  border:1px solid #ff6d00;
+  color:#fff;
+  background:transparent;
+
+  position:relative;
+  overflow:hidden;
+
+  opacity:0;
+  transform:translateY(20px);
+
+  transition:.5s;
+}
+
+#chapter-3 .reset-btn::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:#ff6d00;
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:.4s;
+  z-index:-1;
+}
+
+#chapter-3 .reset-btn:hover::before{
+  transform:scaleX(1);
+}
+
+#chapter-3.is-expand .reset-btn{
+  opacity:1;
+  transform:translateY(0);
+  transition-delay:.7s; /* ⭐ 마지막 등장 */
+}

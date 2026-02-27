@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>그돈씨</title>
+    <link rel="stylesheet" href="./reset.css">
+    <!-- gdon.css + gdonmodal.css 합친 파일 -->
+    <link rel="stylesheet" href="./gdon.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="icon" type="image/png" href="./images/403_favicon5.ico">
+</head>
+<body>
+    <!-- ============================= HEADER ============================== -->
+    <header id="header" class="site-header">
+        <div class="header-inner">
+            <h1 class="logo">
+                <a href="../403motors-mainpage/main.html" aria-label="403 MOTORS 홈">
+                    <img src="./images/mainLogo.png" alt="403 MOTORS" />
+                </a>
+            </h1>
+
+            <nav class="gnb" aria-label="메인 메뉴">
+                <ul class="gnb-list">
+                    <li class="gnb-item">
+                        <a href="../403motors-carlistpage/carlist.html" class="gnb-link">모든 차 보기</a>
+                        <ul class="sub-menu">
+                            <!-- <li><a href="#">베스트 차량</a></li> -->
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#" class="gnb-link">맞춤견적</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-custompage/custom.html">맞춤 견적 받기</a></li>
+                            <li><a href="../403motors-customlist/customlist.html">견적서 목록</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#none" class="gnb-link">구매 가이드</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-error/403error.html">구매 절차 안내</a></li>
+                            <li><a href="../403motors-error/403error.html">차량 비교 가이드</a></li>
+                            <li><a href="../403motors-error/403error.html">유지비 가이드</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="../403motors-eventpage/eventlist.html" class="gnb-link">이벤트</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-eventpage/eventlist.html">진행중 이벤트</a></li>
+                            <li><a href="../403motors-eventpage/eventlist.html">종료된 이벤트</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item is-highlight">
+                        <a href="#none" class="gnb-link">이색기능</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-money/gdon.html">그 돈이면</a></li>
+                            <li><a href="../403motors-structure/tier-result.html">내 차 계급은?</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#none" class="gnb-link">고객지원</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-error/403error.html">공지사항</a></li>
+                            <li><a href="../403motors-error/403error.html">자주묻는 질문</a></li>
+                            <li><a href="../403motors-error/403error.html">1:1 문의</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-auth">
+                <a class="auth-link" href="../403motors-loginsign/login.html">로그인/회원가입</a>
+                <a class="auth-link" href="../403motors-mypage/mypage.html">마이페이지</a>
+            </div>
+        </div>
+
+        <div class="header-drop-bg" aria-hidden="true"></div>
+    </header>
+
+    <!-- ============================= SEARCH ============================== -->
+    <section class="compare">        
+        <div class="compare-hero">
+            <h1><span>같은 가격, 다른 클래스</span></h1>
+            <p>입력하신 모델과 비슷한 가격대의 업그레이드 모델을 안내해드립니다.</p>
+            
+            <div class="compare-search">
+                <input type="text" placeholder="제네시스 G90L 롱휠베이스">
+                <img src="images/mdi-light_magnify.png" alt="검색아이콘" class="search-icon">
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= MODAL ============================== -->
+    <section class="price-compare-modal" aria-hidden="true">
+        <div class="modal-panel">
+            <div class="modal-header">
+                <h2 class="modal-title">같은 가격, 다른 클래스</h2>
+            </div>
+
+            <div class="modal-content">
+                <article class="base-car">
+                    <div class="car-card is-base">
+                        <a href="#" class="car-image">
+                            <img src="images/G80BlackC.png" alt="제네시스 G80">
+                        </a>
+                        <div class="car-info">
+                            <p class="car-brand">제네시스 G80</p>
+                            <p class="car-price">81,490,000원</p>
+                        </div>
+                    </div>
+                </article>
+
+                <section class="compare-slider">
+                    <div class="slider-viewport swiper">
+                        <ul class="slider-track swiper-wrapper">
+                            <li class="car-card swiper-slide is-car-item">
+                                <a href="#" class="car-image">
+                                    <img src="images/q3.png" alt="아우디 Q3">
+                                </a>
+                                <div class="car-info">
+                                    <p class="car-brand">아우디 Q3</p>
+                                    <p class="car-price">90,590,000원</p>
+                                </div>
+                            </li>
+
+                            <li class="car-card swiper-slide is-car-item">
+                                <a href="#" class="car-image">
+                                    <img src="images/q5.png" alt="아우디 Q5">
+                                </a>
+                                <div class="car-info">
+                                    <p class="car-brand">아우디 Q5</p>
+                                    <p class="car-price">81,460,000원</p>
+                                </div>
+                            </li>
+
+                            <li class="car-card swiper-slide is-car-item">
+                                <a href="#" class="car-image">
+                                    <img src="images/gv70.png" alt="제네시스 GV70">
+                                </a>
+                                <div class="car-info">
+                                    <p class="car-brand">제네시스 GV70</p>
+                                    <p class="car-price">82,496,340원</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="slider-nav">
+                        <button class="slider-prev">‹</button>
+                        <button class="slider-next">›</button>
+                    </div>
+                </section>
+            </div>
+
+            <div class="modal-footer">
+                <a href="../403motors-detailpage/bests4.html" class="cta-btn primary">자세히 보기</a>
+                <a href="../403motors-structure/tier-result.html" class="cta-btn">차량 계급도 확인하기</a>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./gdon.js"></script>
+</body>
+</html>

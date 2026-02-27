@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>403 Motors - 대시보드</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.19/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <link rel="stylesheet" href="admin_common.css">
+    <link rel="stylesheet" href="admin_dashboard.css"> 
+    <link rel="icon" type="image/png" href="./image/403_favicon5.ico">
+</head>
+
+<body class="flex h-screen overflow-hidden">
+
+    <aside class="w-64 bg-card flex flex-col border-none overflow-y-auto shrink-0">
+        <div class="main_logo">
+            <a href="../../403motors-admin/403admin_dashboard/admin_dashboard.html"><img src="image/logo_2.png" alt="logo2" class="p-6 mt-4"></a>
+        </div>
+        <ul class="menu w-full p-0 gap-1">
+            <li>
+                <a href="../../403motors-mainpage/main.html" id="menu-indexMainpage">
+                    <i class="fa-solid fa-house w-6 text-center ml-2"></i> 메인페이지
+                </a>
+            </li>
+            <li>
+                <a href="../../403motors-admin/403admin_member/admin_member.html" id="menu-member" onclick="changeMainPage('member')">
+                    <i class="fa-solid fa-users w-6 text-center ml-2"></i> 회원관리
+                </a>
+            </li>
+            <li>
+                <a href="../../403motors-admin/403admin_banner/admin_banner.html" id="menu-banner" onclick="changeMainPage('banner')">
+                    <i class="fa-solid fa-images w-6 text-center ml-2"></i> 배너관리
+                </a>
+            </li>
+            <li>
+                <a href="../../403motors-admin/403admin_cars/admin_cars.html" id="menu-vehicle" onclick="changeMainPage('vehicle')">
+                    <i class="fa-solid fa-car w-6 text-center ml-2"></i> 차량관리
+                </a>
+            </li>
+            <li>
+                <a href="../../403motors-admin/403admin_event/admin_event.html" id="menu-event" onclick="changeMainPage('event')">
+                    <i class="fa-solid fa-gift w-6 text-center ml-2"></i> 이벤트관리
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <main class="flex-1 h-full flex flex-col overflow-hidden bg-[#111111] p-10" id="main-content">
+        <div id="page-dashboard" class="main-section h-full flex flex-col fade-in">
+            
+            <div class="grid grid-cols-4 gap-6 mb-8 shrink-0">
+                <div class="bg-card p-8 rounded shadow-lg border border-[#333]">
+                    <h3 class="text-sub text-sm mb-2 font-medium">총 회원수</h3>
+                    <p class="text-3xl text-white font-bold mb-2">1 명</p>
+                    <p class="text-xs text-[#4C9A2A] font-bold">▲ 100% (0명 대비)</p>
+                </div>
+                <div class="bg-card p-8 rounded shadow-lg border border-[#333]">
+                    <h3 class="text-sub text-sm mb-2 font-medium">오늘 방문자</h3>
+                    <p class="text-3xl text-white font-bold mb-2">12</p>
+                    <p class="text-xs text-sub font-medium">- 변동 없음</p>
+                </div>
+                <div class="bg-card p-8 rounded shadow-lg border border-[#333]">
+                    <h3 class="text-sub text-sm mb-2 font-medium">차량 구매 문의</h3>
+                    <p class="text-3xl text-white font-bold mb-2">20 건</p>
+                    <p class="text-xs text-[#4C9A2A] font-bold">▲ 5% (지난달 대비)</p>
+                </div>
+                <div class="bg-card p-8 rounded shadow-lg border border-[#333]">
+                    <h3 class="text-sub text-sm mb-2 font-medium">신규 회원 가입</h3>
+                    <p class="text-3xl text-white font-bold mb-2">0 명</p>
+                    <p class="text-xs text-[#ea3a3d] font-bold">▼ 0명 (어제 대비)</p>
+                </div>
+            </div>
+
+            <div class="bg-card mb-0 shadow-lg flex-1 flex flex-col overflow-hidden border border-[#333]">
+                
+                <div class="navbar bg-card border-b shadow-sm shrink-0 border-[#333] flex items-center p-0 z-30">
+                    <div class="w-full px-4 py-4 flex justify-between items-center">
+                        <h2 class="label-text text-lg text-white border-l-4 border-[#ff6d00] pl-3">최근 차량 등록 목록</h2>
+                        <a href="../403admin_member/admin_member.html" class="text-sm text-sub hover:text-white font-medium transition-colors">더보기 ></a>
+                    </div>
+                </div>
+
+                <div class="flex-1 overflow-y-auto relative p-0">
+                    <table class="table text-center w-full">
+                        <thead class="sticky top-0 z-10 bg-card text-main">
+                            <tr>
+                                <th class="py-3 px-4 border-b border-[#333] font-semibold">No</th>
+                                <th class="py-3 px-4 border-b border-[#333] font-semibold">브랜드</th>
+                                <th class="py-3 px-4 border-b border-[#333] font-semibold">모델명</th>
+                                <th class="py-3 px-4 border-b border-[#333] font-semibold">트림</th>
+                                <th class="py-3 px-4 border-b border-[#333] font-semibold">연식</th>
+                                <th class="py-3 px-4 border-b border-[#333] font-semibold">구동방식</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-main text-sm font-medium">
+                            <tr class="hover:bg-[#333] transition">
+                                <td>1</td>
+                                <td class="fw-500 text-white">GENESIS</td>
+                                <td class="fw-500 text-white">GV80</td>
+                                <td>Standard</td>
+                                <td>2026</td>
+                                <td>AWD</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

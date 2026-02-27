@@ -1,0 +1,340 @@
+@charset "UTF-8";
+
+
+/* ==================================================
+공통
+================================================== */
+main .section {
+    width: 100%;
+    color: #fff;
+    font-weight: 300;
+}
+
+main .section .wrap {
+    width: 80%;
+    margin: 0 auto;
+}
+
+main .wrap .line {
+    width: 50px;
+    height: 5px;
+    background-color: #ff6d00;
+}
+
+.no-select {
+    user-select: none;  /* 마우스로 글자나 이미지 드래그해서 선택하는 걸 막아줌 */
+}
+
+
+
+/* =================================================1=
+HERO
+================================================== */
+main .section-hero {
+    min-height: 960px;
+    background: url(images/A8-1.jpg) center / 130% no-repeat;
+    padding-top: 300px;
+    box-sizing: border-box;
+}
+
+main .section-hero .wrap h1 {
+    font-size: 60px;
+}
+
+main .section-hero .wrap p {
+    font-size: 30px;
+    margin-top: 25px;
+    font-weight: 200;
+}
+main .section-hero .wrap p:last-child{
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+
+
+/* =================================================2=
+INTRO
+================================================== */
+main .section-intro {
+    min-height: 950px;
+    /* padding-top: 140px; */
+    padding-top: 120px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+main .section-intro .wrap {
+    position: relative;
+}
+
+main .section-intro .wrap h2 {
+    font-size: 60px;
+}
+
+main .section-intro > .wrap > p {
+    font-size: 30px;
+    margin-top: 18px;
+}
+
+main .section-intro .wrap img {
+    width: 380px;
+    display: block;
+    margin: 240px 0 50px auto;
+    will-change: transform;
+    transform-origin: center center;
+    backface-visibility: hidden;
+}
+
+main .section-intro .wrap .info {
+    width: 727px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+main .section-intro .wrap .info h3 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+main .section-intro .wrap .info p {
+    font-size: 40px;
+}
+
+main .section-intro .wrap .info .line {
+    width: 1px;
+    height: 100px;
+    background-color: #fff;
+}
+
+
+
+/* =================================================3=
+DESIGN
+================================================== */
+main .section-design {
+    min-height: 950px;
+    background: url(images/A8-3.jpg) center 20% / 130% no-repeat;
+    padding-top: 350px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+main .section-design .wrap h2 {
+    font-size: 60px;
+}
+
+main .section-design .wrap .line {
+    margin: 29px auto;
+}
+
+main .section-design .wrap .typing .txt {
+    font-size: 30px;
+    overflow: hidden;
+}
+
+
+
+/* =================================================4=
+동영상
+================================================== */
+main .section-video {
+    min-height: 1020px;
+    background-color: #111;
+    padding-top: 101px;
+    box-sizing: border-box;
+}
+
+main .section-video .wrap {
+    height: 818px;
+    overflow: hidden;
+}
+
+main .section-video .wrap h2 {
+    font-size: 60px;
+}
+
+main .section-video .wrap .line {
+    margin: 14px 0 28px;
+}
+
+main .section-video > .wrap > p {
+    font-size: 21px;
+    margin-bottom: 71px;
+    font-weight: 200;
+}
+
+/* -------- 비디오 영역 -------- */
+main .section-video .wrap .videoBox {
+    display: flex;
+}
+
+main .section-video .wrap .videoBox .mainVideo video {
+    width: 1128px;
+    height: 607px;
+    object-fit: cover;
+}
+
+/* -------- 썸네일 -------- */
+main .section-video .wrap .videoBox .ssum {
+    margin-left: 29px;
+    height: 607px;
+    overflow-y: auto;    /* 내용이 넘칠 때만 스크롤을 자동으로 만들어주는 속성 */
+    scrollbar-width: none;  /* 스크롤은 되는데 스크롤바는 안 보이게 */
+    -ms-overflow-style: none;
+}
+
+main .section-video .wrap .videoBox .ssum::-webkit-scrollbar {  /* 기본으로 생성되는 스크롤바 UI*/
+    display: none;
+}
+
+main .section-video .wrap .videoBox .ssum li {
+    margin-bottom: 35px;
+    position: relative;
+    cursor: pointer;
+}
+
+main .section-video .wrap .videoBox .ssum li:last-child {
+    margin-bottom: 0;
+}
+
+main .section-video .wrap .videoBox .ssum li > img:first-child {
+    width: 332px;
+    height: 179px;
+    opacity: 0.5;
+    filter: blur(0.5px);
+    transition: opacity 0.25s ease, filter 0.25s ease;
+}
+
+main .section-video .wrap .videoBox .ssum li.active > img:first-child {
+    opacity: 1;
+    filter: blur(0);
+}
+
+main .section-video .wrap .videoBox .ssum li:hover > img:first-child {
+    opacity: 0.7;
+    filter: blur(0.3px);
+}
+
+main .section-video .wrap .videoBox .ssum li.is-playing:hover > img:first-child {
+    opacity: 1;
+    filter: blur(0);
+}
+
+/* -------- 재생 버튼 -------- */
+main .section-video .wrap .videoBox .ssum li .playBtn img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+main .section-video .wrap .videoBox .ssum li .playBtn img:first-child {
+    width: 20px;
+    height: 20px;
+    transform: translate(-60%, -50%) rotate(-45deg);
+}
+
+main .section-video .wrap .videoBox .ssum li .playBtn img:last-child {
+    width: 40px;
+    height: 40px;
+}
+
+/* -------- 슬라이드 바 -------- */
+main .section-video .wrap .videoBox .slideBar {
+    width: 5px;
+    height: 607px;
+    background-color: #fff;
+    margin-left: 18px;
+    position: relative;
+}
+
+main .section-video .wrap .videoBox .slideBar .bar {
+    width: 5px;
+    height: 121px;
+    background-color: #767676;
+    position: absolute;
+    top: 0;
+    left: 0;
+    cursor: pointer;
+}
+
+
+
+/* =================================================5=
+OUTRO
+================================================== */
+main .section-outro {
+    min-height: 950px;
+    background: url(images/A8-5.jpg) 35% / cover no-repeat;
+    padding-top: 340px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+main .section-outro .wrap h2 {
+    font-size: 60px;
+}
+
+main .section-outro .wrap .line {
+    margin: 29px auto;
+    transform-origin: center;
+}
+
+main .section-outro .wrap p {
+    font-size: 30px;
+}
+
+
+
+/* ==================================================
+TOP BUTTON
+================================================== */
+#topBtn{
+    position: fixed;
+    right: 30px;
+    bottom: 40px;
+    width: 60px;
+    height: 90px;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    z-index: 9000;
+
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.4s ease;
+}
+
+#topBtn.is-show{
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+#topBtn img{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* hover 이미지 기본 숨김 */
+#topBtn .top-hover{
+    opacity: 0;
+}
+
+#topBtn:hover .top-default{
+    opacity: 0;
+    transform: translateY(-6px);
+}
+
+#topBtn:hover .top-hover{
+    opacity: 1;
+    transform: translateY(-6px);
+}

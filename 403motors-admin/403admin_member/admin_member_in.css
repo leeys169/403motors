@@ -1,0 +1,42 @@
+@charset "utf-8";
+.table th { 
+    font-size: var(--font-size-base); 
+    color: white; 
+    font-weight: 400; 
+    border-bottom: 1px solid #444; 
+    text-align: center; 
+    background-color: var(--color-bg-3); 
+}
+.table td { 
+    font-size: var(--font-size-base); 
+    border-bottom: 1px solid #333; 
+    padding-top: 1rem; 
+    padding-bottom: 1rem; 
+    text-align: center; 
+    vertical-align: middle; 
+    color: var(--color-text-main);
+}
+
+/* [상세 페이지 전용] 라디오 버튼 -> 버튼 스타일 커스텀 */
+.status-radio:checked + label {
+    background-color: var(--color-brand);
+    color: white;
+    border-color: var(--color-brand);
+}
+.status-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+    padding: 0 16px;
+    font-size: 13px;
+    background-color: #333;
+    border: 1px solid #444;
+    color: #767676;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.status-label:hover {
+    background-color: #444;
+    color: #bbb;
+}

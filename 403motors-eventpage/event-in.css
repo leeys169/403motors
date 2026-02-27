@@ -1,0 +1,313 @@
+section{
+    width: 100%;
+}
+
+.site-header{
+    border-bottom: 1px solid #bbbbbb5d;
+}
+/* section > nav ( breadcrumb ) */
+
+section .breadcrumb ul{
+    color: #BBB;
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 100px;
+    font-size: 14px; font-weight: 200;
+}
+section .breadcrumb ul li{
+    margin-right: 5px;
+}
+
+/* section > detailhead */
+
+section .detailhead{
+    width: 80%; 
+    margin: 0 auto; 
+    margin-top: 50px;
+    color: #fff;
+}
+
+section .detailhead .cm-label{
+    background-color: #FF6D00;
+    width: 120px;
+    font-size: 16px;
+    font-weight: 300;
+    padding: 5px 10px;
+    text-align: center;
+    letter-spacing: 0;
+}
+
+section .mainTit{
+    width: 80%; margin: 0 auto;
+    color: #fff;
+}
+
+section .mainTit h1{font-weight: 200; font-size: 48px; margin-bottom: 10px;}
+
+section .mainTit .status{
+    display: flex;
+    gap: 20px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+section .mainTit .status .status1{
+    background-color: #767676;
+    color: #fff;
+    padding: 5px 10px;
+    /* display: none; */
+}
+
+section .mainTit .status .status2{
+    background-color: #680707;
+    color: #fff;
+    padding: 5px 10px;
+    /* display: none; */
+}
+
+section .mainTit .date{font-weight: 200; font-size: 18px; color: #BBB;}
+
+section .line{
+    width: 80%; margin: 0 auto;
+    border-top: 1px solid #333;
+    margin-top: 50px; margin-bottom: 50px;
+}
+
+section .main-visual{
+    width: 80%; margin: 0 auto;
+    color: #fff;
+}
+
+section .main-visual img{
+    width: 100%;
+}
+
+section .main-visual h2{
+    height: 200px; line-height: 200px;
+    font-size: 40px; font-weight: 200;
+}
+
+/* -------------------------------------table ( first-box )*/
+
+section table{
+    width: 80%; margin: 0 auto;
+    border-collapse: collapse;
+    color: #fff;
+}
+
+section .genesis-table .first-box th{
+    text-align: left; width: 15%;
+    padding-top: 30px; padding-bottom: 80px;
+    border-top: 1px solid #333;
+    font-weight: 300;
+}
+section .genesis-table .first-box .firstBtn a{
+    display: block;
+    border: 1px solid #bbbbbbb0;
+    width: 130px; 
+    height: 45px; line-height: 45px; 
+    text-align: center;
+    white-space: nowrap;
+    font-weight: 300;
+    letter-spacing: 0;
+}
+
+
+section .genesis-table .first-box td{
+    border-top: 1px solid #333;
+    padding-top: 30px; padding-bottom: 80px;
+}
+
+section .genesis-table .first-box .gap{
+    width: 5%; border: none;
+}
+
+/* second-box */
+
+section .genesis-table .second-box th{
+    text-align: left; width: 15%;
+    padding-top: 30px; padding-bottom: 30px;
+    border-top: 1px solid #333;
+    font-weight: 300;
+}
+
+section .genesis-table .second-box td{
+    border-top: 1px solid #333;
+    padding-top: 30px; padding-bottom: 30px;
+    font-weight: 200;
+    letter-spacing: 0;
+}
+
+section .genesis-table .second-box .gap{
+    width: 5%; border: none;
+}
+
+
+section .genesis-table .third-box th{
+    text-align: left; width: 15%;
+    padding-top: 30px;
+    border-top: 1px solid #333;
+    font-weight: 300;
+}
+
+section .genesis-table .third-box td{
+    border-top: 1px solid #333;
+    padding-top: 30px;
+    font-weight: 200;
+    letter-spacing: 0;
+}
+section .genesis-table .third-box .gap{
+    width: 5%; border: none;
+}
+
+
+
+/* ---------------------------------------------- */
+
+
+section .genesis-table .box2-wrap {
+    display: grid;
+    grid-template-columns: 15% 1fr;
+    column-gap: 5%;
+    padding-top: 80px;
+}
+
+section .genesis-table .box2-left {
+    border-top: 1px solid #333;
+    padding-top: 40px;
+    font-size: 16px; font-weight: 300;
+}
+
+section .genesis-table .box2-right {
+    border-top: 1px solid #333;
+}
+
+section .genesis-table .car-title {
+    margin-top: 120px;
+}
+
+section .genesis-table .car-img {
+    width: 50%;
+    margin: 0 auto; margin-top: -50px;
+    margin-left: 70px;
+}
+
+section .genesis-table .inner-table{
+    text-align: center;
+    height: 120px;
+    margin-left: 0px;
+}
+
+section .genesis-table .inner-table tr>th{
+    color: #111; font-weight: 300;
+}
+
+section .genesis-table .inner-table tr:nth-child(1){
+    background-color: #BBB;
+}
+
+section .genesis-table .inner-table th:nth-child(2),
+section .genesis-table .inner-table td:nth-child(2){
+    border-left: 1px solid #333;
+    border-right: 1px solid #333;
+}
+
+section .genesis-table .inner-table{
+    border: 1px solid #767676;
+}
+
+
+/* -------------------------------------- car-notice */
+
+section .genesis-table .car-notice p{
+    margin-top: 50px; margin-bottom: 50px;
+    color: #BBB; font-weight: 300;
+    margin-left: 300px; font-size: 14px;
+    line-height: 1.9;
+}
+
+section .info-notice{
+    display: flex;
+    width: 80%; margin: 0 auto;
+    color: #fff;
+}
+
+section .info-notice .info-text1{
+    width: 15%;
+    border-top: 1px solid #333;
+}
+
+section .info-notice .gap{
+    width: 5%;
+}
+
+section .info-notice .info-text1 p{
+    padding-top: 30px;
+    font-size: 16px;
+    font-weight: 300;
+}
+
+section .info-notice .info-text2{
+    border-top: 1px solid #333;
+    width: 80%; padding-top: 30px;
+    font-weight: 300;
+    color: #BBB;
+    line-height: 1.7;
+    letter-spacing: 0;
+    font-size: 14px;
+}
+
+section .info-notice .info-text2 p span{
+    line-height: 3;
+    color: #fff;
+}
+
+/* btn */
+section .btn{
+    width: 80%;
+    margin: 100px auto;
+    text-align: right;
+}
+
+section .btn button a{
+    color: #fff;
+    font-weight: 300;
+    letter-spacing: 0;
+}
+
+section .btn button{
+    width: 80px; height: 40px;
+    border: 1px solid #FF6D00;
+    background-color: transparent;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+section .btn button span{
+    position: relative;
+    z-index: 2;
+}
+section .btn button::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #FF6D00;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease; 
+    z-index: 1;
+}
+
+section .btn button:hover{
+    color: #fff;
+}
+
+section .btn button:hover::after{
+    transform: scaleX(1);  
+}

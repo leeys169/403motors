@@ -1,0 +1,255 @@
++<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>403 Motors - 이벤트</title>
+    <link rel="stylesheet" href="eventlist.css">
+    <link rel="stylesheet" href="reset.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="icon" href="./403_favicon5.ico">
+
+    <script>
+        const link = document.createElement('link');
+        link.rel = 'icon';
+        link.href = './403_favicon5.ico?v=' + Date.now();
+        document.head.appendChild(link);
+    </script>
+</head>
+<body>
+    <header id="header" class="site-header">
+        <div class="header-inner">
+            <h1 class="logo">
+                <a href="../403motors-mainpage/main.html" aria-label="403 MOTORS 홈">
+                    <img src="./images/mainLogo.png" alt="403 MOTORS" />
+                </a>
+            </h1>
+
+            <nav class="gnb" aria-label="메인 메뉴">
+                <ul class="gnb-list">
+                    <li class="gnb-item">
+                        <a href="../403motors-carlistpage/carlist.html" class="gnb-link">모든 차 보기</a>
+                        <ul class="sub-menu">
+                            <!-- <li><a href="#">베스트 차량</a></li> -->
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#" class="gnb-link">맞춤견적</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-custompage/custom.html">맞춤 견적 받기</a></li>
+                            <li><a href="../403motors-customlist/customlist.html">견적서 목록</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#none" class="gnb-link">구매 가이드</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-error/403error.html">구매 절차 안내</a></li>
+                            <li><a href="../403motors-error/403error.html">차량 비교 가이드</a></li>
+                            <li><a href="../403motors-error/403error.html">유지비 가이드</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="../403motors-eventpage/eventlist.html" class="gnb-link">이벤트</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-eventpage/eventlist.html">진행중 이벤트</a></li>
+                            <li><a href="../403motors-eventpage/eventlist.html">종료된 이벤트</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item is-highlight">
+                        <a href="#none" class="gnb-link">이색기능</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-money/gdon.html">그 돈이면</a></li>
+                            <li><a href="../403motors-structure/tier-result.html">내 차 계급은?</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#none" class="gnb-link">고객지원</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-error/403error.html">공지사항</a></li>
+                            <li><a href="../403motors-error/403error.html">자주묻는 질문</a></li>
+                            <li><a href="../403motors-error/403error.html">1:1 문의</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-auth">
+                <a class="auth-link" href="../403motors-loginsign/login.html">로그인/회원가입</a>
+                <a class="auth-link" href="../403motors-mypage/mypage.html">마이페이지</a>
+            </div>
+        </div>
+
+        <div class="header-drop-bg" aria-hidden="true"></div>
+    </header>
+
+
+<!-- ----------------------------------------------section -->
+
+    <section>
+        <h1 class="mainText">EVENT</h1>
+
+        <div class="topBtn">
+            <p>진행중 이벤트</p>
+            <p>종료된 이벤트</p>
+        </div>
+
+        <div class="eventAll">
+            <!-- -------------------------- 진행중인 이벤트 -->
+            <div class="on-event">
+                <ul class="dis-Wrap">
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/EVENT1.png" alt="">
+                            <h1 class="mainTxt">제네시스 저금리 할부 프로모션</h1>
+                            <p class="subTxt">2026-01-09 ~ 2026-01-31</p>
+                            <p class="bg">GENESIS ALL</p>
+                        </a>
+                    </li>
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/event2.jpg" alt="">
+                            <h1 class="mainTxt">KGM EV 배터리 안심보장 프로그램</h1>
+                            <p class="subTxt">2026-01-09 ~ 2026-01-31</p>
+                            <p class="bg">KGM EV ALL</p>
+                        </a>
+                    </li>
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/EVENT3.png" alt="">
+                            <h1 class="mainTxt">해비치 호텔&리조트 제주 HONORS G 라운지 프로모션</h1>
+                            <p class="subTxt">2026-01-09 ~ 2026-01-31</p>
+                            <p class="bg">G90 / G80 / GV80</p>
+                        </a>
+                    </li>
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/EVENT4.png" alt="">
+                            <h1 class="mainTxt">제네시스 특화 구매 프로그램 (THE BETTER CHOICE)</h1>
+                            <p class="subTxt">2026-01-09 ~ 2026-01-31</p>
+                            <p class="bg">GENESIS ALL</p>
+                        </a>
+                    </li>
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/EVENT5.png" alt="">
+                            <h1 class="mainTxt">제네시스 트레이드인 프로그램 1월 혜택 안내</h1>
+                            <p class="subTxt">2026-01-01 ~ 2026-01-31</p>
+                            <p class="bg">GENESIS ALL</p>
+                        </a>
+                    </li>
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/event6.jpg" alt="">
+                            <h1 class="mainTxt">시승혜택 + 출고혜택 "전시장 내방 이벤트"</h1>
+                            <p class="subTxt">2026-01-01 ~ 2026-01-31</p>
+                            <p class="bg">KGM EV ALL</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- ---------------------------- 종료된 이벤트 -->
+            <div class="end-event">
+                <ul class="dis-Wrap">
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/event-1.jpg" alt="">
+                            <h1 class="mainTxt">제네시스 8040 프로모션</h1>
+                            <p class="subTxt">2026-11-01 ~ 2026-11-30</p>
+                            <p class="bg">종료 된 이벤트</p>
+                        </a>
+                    </li>
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/event-2.jpg" alt="">
+                            <h1 class="mainTxt">제네시스 EV 부담 DOWN 할부 프로모션</h1>
+                            <p class="subTxt">2026-11-01 ~ 2026-11-30</p>
+                            <p class="bg">종료 된 이벤트</p>
+                        </a>
+                    </li>
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/event-3.jpg" alt="">
+                            <h1 class="mainTxt">2026 GV70출시 기념 고객 참여 이벤트</h1>
+                            <p class="subTxt">2026-10-20 ~ 2026-10-27</p>
+                            <p class="bg">종료 된 이벤트</p>
+                        </a>
+                    </li>
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/event-4.jpg" alt="">
+                            <h1 class="mainTxt">제네시스 파이낸스 출시 기념 출고 고객 이벤트</h1>
+                            <p class="subTxt">2025-10-01 ~ 2025-11-28</p>
+                            <p class="bg">종료 된 이벤트</p>
+                        </a>
+                    </li>
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/event-5.jpg" alt="">
+                            <h1 class="mainTxt">2025년 추석 특별 무상점검 서비스</h1>
+                            <p class="subTxt">2025-09-17 ~ 2025-10-01</p>
+                            <p class="bg">종료 된 이벤트</p>
+                        </a>
+                    </li>
+                    <li class="eventBox">
+                        <a href="../403motors-eventpage/event-in.html">
+                            <img src="images/event-6.jpg" alt="">
+                            <h1 class="mainTxt">가장 매혹적인 순간의 탄생, GV80 사진 공모전</h1>
+                            <p class="subTxt">2025-09-10 ~ 2025-10-17</p>
+                            <p class="bg">종료 된 이벤트</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+<!-- ---------------------------------------- footer -->
+
+    <footer id="footer" class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <nav class="footer-links" aria-label="푸터 링크">
+                    <a href="#">보증 안내</a><span class="sep">|</span>
+                    <a href="#">사이트맵</a><span class="sep">|</span>
+                    <a href="#">이용약관</a><span class="sep">|</span>
+                    <a href="#">저작권 안내</a><span class="sep">|</span>
+                    <a href="#">자동차 교환 및 환불 중재 규정 안내</a><span class="sep">|</span>
+                    <a href="#">하자 재발 통보 안내</a><span class="sep">|</span>
+                    <a href="#" class="is-highlight">개인정보 처리방침</a>
+                </nav>
+
+                <div class="footer-sns" aria-label="SNS">
+                    <a href="#" aria-label="Instagram">
+                        <img src="./images/iconoir_instagram.png" alt="인스타" aria-hidden="true" />
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <img src="./images/mage_facebook.png" alt="페이스북" aria-hidden="true" />
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <img src="./images/arcticons_youtube.png" alt="유튜브" aria-hidden="true" />
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-mid">
+                <p>통신판매업신고번호: 2025-경기일산-7942 <span class="sep">|</span> 대표전화: 1588-0109 <span class="sep">|</span> 이메일:
+                    thejocar@403-motors.co.kr</p>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-logo">
+                    <img src="./images/mainLogo.png" alt="403 MOTORS" />
+                </div>
+                <p class="copyright">© Copyright 2026 403 MOTORS Company.<br />All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="eventlist.js"></script>
+</body>
+</html>

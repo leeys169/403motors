@@ -1,0 +1,97 @@
+section{
+    width: 100%;
+    color: #fff;
+    margin-bottom: 80px;
+}
+
+.site-header{
+    border-bottom: 1px solid #bbbbbb5d;
+}
+
+section .mainText{
+    font-size: 60px;
+    text-align: center;
+    height: 300px;
+    line-height: 300px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+/* -------------------- 버튼  */
+section .topBtn{
+    width: 80%;
+    height: 80px;
+    margin: 0 auto;
+    display: flex;
+    background-color: #222222;
+    color: #ffffff;
+    text-align: center;
+}
+
+section .topBtn>p{
+    width: 50%;
+    line-height: 80px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: all 0.3s;
+}
+
+section .topBtn p:nth-child(1){
+    border-right: 1px solid #767676;
+}
+
+section .topBtn>p:hover{
+    color: #FF6D00;
+}
+
+/* --------------------    eventAll */
+
+section .eventAll{
+    width: 80%; margin: 0 auto;
+    margin-top: 40px;
+}
+
+.eventAll .dis-Wrap{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px 40px;
+}
+
+.eventAll .dis-Wrap .eventBox{
+    background-color: #222222;
+    /* width: 48%; */
+    max-width: 750px;
+    padding: 25px;
+}
+
+section .eventAll img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+section ul .eventBox .mainTxt{
+    font-size: 26px;
+    font-weight: 300;
+    margin: 20px 0px 10px;
+}
+
+section ul .eventBox .subTxt{
+    color: #bbb;
+    font-weight: 200;
+}
+
+section ul .eventBox .bg{
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 0;
+    background-color: #FF6D00;
+    width: 140px;
+    text-align: center;
+    height: 30px;
+    line-height: 30px;
+    white-space: nowrap;
+    margin-top: 20px;
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>403 Motors - 그돈씨</title>
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="./tier-result.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="./images/403_favicon5.ico">
+</head>
+<body>
+    <header id="header" class="site-header">
+        <div class="header-inner">
+            <h1 class="logo">
+                <a href="../403motors-mainpage/main.html" aria-label="403 MOTORS 홈">
+                    <img src="./images/mainLogo.png" alt="403 MOTORS" />
+                </a>
+            </h1>
+
+            <nav class="gnb" aria-label="메인 메뉴">
+                <ul class="gnb-list">
+                    <li class="gnb-item">
+                        <a href="../403motors-carlistpage/carlist.html" class="gnb-link">모든 차 보기</a>
+                        <ul class="sub-menu">
+                            <!-- <li><a href="#">베스트 차량</a></li> -->
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#" class="gnb-link">맞춤견적</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-custompage/custom.html">맞춤 견적 받기</a></li>
+                            <li><a href="../403motors-customlist/customlist.html">견적서 목록</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#none" class="gnb-link">구매 가이드</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-error/403error.html">구매 절차 안내</a></li>
+                            <li><a href="../403motors-error/403error.html">차량 비교 가이드</a></li>
+                            <li><a href="../403motors-error/403error.html">유지비 가이드</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="../403motors-eventpage/eventlist.html" class="gnb-link">이벤트</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-eventpage/eventlist.html">진행중 이벤트</a></li>
+                            <li><a href="../403motors-eventpage/eventlist.html">종료된 이벤트</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item is-highlight">
+                        <a href="#none" class="gnb-link">이색기능</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-money/gdon.html">그 돈이면</a></li>
+                            <li><a href="../403motors-structure/tier-result.html">내 차 계급은?</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#none" class="gnb-link">고객지원</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-error/403error.html">공지사항</a></li>
+                            <li><a href="../403motors-error/403error.html">자주묻는 질문</a></li>
+                            <li><a href="../403motors-error/403error.html">1:1 문의</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-auth">
+                <a class="auth-link" href="../403motors-loginsign/login.html">로그인/회원가입</a>
+                <a class="auth-link" href="../403motors-mypage/mypage.html">마이페이지</a>
+            </div>
+        </div>
+
+        <div class="header-drop-bg" aria-hidden="true"></div>
+    </header>
+    <!-- =============================== CHAPTER 1 =============================== -->
+    <section id="chapter-1" class="chapter chapter-search is-active">
+        <div class="chapter-inner">
+
+            <!-- 설명 영역 -->
+            <div class="chapter-desc">
+                <h2 class="chapter-title">내 차량 계급은 어떻게 될까?</h2>
+                <p class="chapter-sub">입력하신 모델의 계급과 티어를 안내합니다</p>
+            </div>
+
+            <!-- 검색 영역 -->
+            <div class="chapter-search-box">
+                <input 
+                    type="text"
+                    class="search-input"
+                    placeholder="제네시스 G90L 롱휠베이스"
+                    aria-label="차량 모델 검색"
+                />
+                <button class="search-btn" aria-label="검색">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================== CHAPTER 2 =============================== -->
+    <section id="chapter-2" class="chapter chapter-tier">
+        <div class="chapter-inner">
+
+            <!-- 설명 영역 -->
+            <div class="chapter-desc">
+                <h2 class="chapter-title">
+                    당신은 <span class="highlight">＃1 TIER</span> 입니다!
+                </h2>
+                <p class="chapter-sub">티어를 클릭해보세요</p>
+            </div>
+
+            <!-- 계급도 영역 -->
+            <div class="tier-wrap">
+
+                <!-- 계급도 이미지 -->
+                <div class="tier-visual">
+                    <img src="./images/pyramid.png" alt="차량 계급도">
+                </div>
+
+                <!-- 티어 텍스트 (데이터 영역) -->
+                <ul class="tier-list">
+                    <li class="tier-item t1">
+                        <a href="#" class="tier-link is-active" data-tier="1">
+                            <span class="tier-num">1 TIER</span>
+                        </a>
+                    </li>
+                    <li class="tier-item t2">
+                        <a href="#" class="tier-link" data-tier="2">
+                            <span class="tier-num">2 TIER</span>
+                        </a>
+                    </li>
+                    <li class="tier-item t3">
+                        <a href="#" class="tier-link" data-tier="3">
+                            <span class="tier-num">3 TIER</span>
+                        </a>
+                    </li>
+                    <li class="tier-item t4">
+                        <a href="#" class="tier-link" data-tier="4">
+                            <span class="tier-num">4 TIER</span>
+                        </a>
+                    </li>
+                    <li class="tier-item t5">
+                        <a href="#" class="tier-link" data-tier="5">
+                            <span class="tier-num">5 TIER</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================== CHAPTER 3 =============================== -->
+    <section id="chapter-3" class="chapter chapter-result">
+
+        <div class="section-inner">
+
+            <div class="result-layout">
+
+                <!-- 카드영역 -->
+                <div class="result-panel">
+                    <!-- 🔥 기존 카드 HTML 그대로 -->
+                    <div class="result">
+                        <div class="result-front">
+                            <div class="result-card">
+                                <div class="card-inner">
+                                    <div class="card-face card-front">
+                                        <h3>TIER 1</h3>
+
+                                        <div class="result-image">
+                                            <img src="./images/SEDAN.png" alt="세단">
+                                        </div>
+
+                                        <div class="result-text">
+                                            <b>
+                                                <span class="result-rank-name">강남 소나타</span> 등급 입니다 !
+                                            </b>
+                                            <p class="carName">렉서스 LX</p>
+                                        </div>
+
+                                        <div class="see-more-btn-all">
+                                            <a href="../403motors-detailpage/bests3.html" class="see-more-btn back-to-start">자세히보기</a>
+                                        </div>
+                                    </div>
+
+                                    <div class="card-face card-back">
+                                        <img src="./images/mainLogo.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="../403motors-structure/tier-result.html" class="reset-btn back-to-start">처음으로 돌아가기</a>
+                </div>
+
+                <!-- 9개 카드 리스트 -->
+                <div class="result-list">
+                    <div class="tier-list-header">
+                        <p class="tier-sub">403 MORTORS</p>
+                        <h4 class="tier-title">같은 TIER 다른 차량</h4>
+                    </div>
+                    <ul class="car-grid">
+                        <!-- 9개 고정 -->
+                        <li class="car-item"><img src="./images/brand_HYUN3.png"><p>현대 그랜저</p></li>
+                        <li class="car-item"><img src="./images/brand_audi2.png"><p>아우디 Q3</p></li>
+                        <li class="car-item"><img src="./images/brand_BENZ3.png"><p>벤츠 G-class</p></li>
+                        <li class="car-item"><img src="./images/brand_Ferrari4.png"><p>마세라티</p></li>
+                        <li class="car-item"><img src="./images/brand_BENZ4.png"><p>벤츠 E-class</p></li>
+                        <li class="car-item"><img src="./images/brand_HYUN1.png"><p>현대 아이오닉6n</p></li>
+                        <li class="car-item"><img src="./images/brand_jenesis3.png"><p>제네시스 GV60</p></li>
+                        <li class="car-item"><img src="./images/brand_jenesis4.png"><p>제네시스 GV70</p></li>
+                        <li class="car-item"><img src="./images/brand_jenesis2.png"><p>제네시스 GV80</p></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ---------js -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./tier-result.js"></script>
+</body>
+</html>

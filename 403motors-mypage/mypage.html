@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>403 Motors - 마이페이지</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="mypage.css">
+    <link rel="icon" type="image/png" href="./images/403_favicon5.ico">
+</head>
+<body>
+        <header id="header" class="site-header">
+        <div class="header-inner">
+            <h1 class="logo">
+                <a href="../403motors-mainpage/main.html" aria-label="403 MOTORS 홈">
+                    <img src="./images/mainLogo.png" alt="403 MOTORS" />
+                </a>
+            </h1>
+
+            <nav class="gnb" aria-label="메인 메뉴">
+                <ul class="gnb-list">
+                    <li class="gnb-item">
+                        <a href="../403motors-carlistpage/carlist.html" class="gnb-link">모든 차 보기</a>
+                        <ul class="sub-menu">
+                            <!-- <li><a href="#">베스트 차량</a></li> -->
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#" class="gnb-link">맞춤견적</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-custompage/custom.html">맞춤 견적 받기</a></li>
+                            <li><a href="../403motors-customlist/customlist.html">견적서 목록</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#none" class="gnb-link">구매 가이드</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-error/403error.html">구매 절차 안내</a></li>
+                            <li><a href="../403motors-error/403error.html">차량 비교 가이드</a></li>
+                            <li><a href="../403motors-error/403error.html">유지비 가이드</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="../403motors-eventpage/eventlist.html" class="gnb-link">이벤트</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-eventpage/eventlist.html">진행중 이벤트</a></li>
+                            <li><a href="../403motors-eventpage/eventlist.html">종료된 이벤트</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item is-highlight">
+                        <a href="#none" class="gnb-link">이색기능</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-money/gdon.html">그 돈이면</a></li>
+                            <li><a href="../403motors-structure/tier-result.html">내 차 계급은?</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#none" class="gnb-link">고객지원</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-error/403error.html">공지사항</a></li>
+                            <li><a href="../403motors-error/403error.html">자주묻는 질문</a></li>
+                            <li><a href="../403motors-error/403error.html">1:1 문의</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-auth">
+                <a class="auth-link" href="../403motors-loginsign/login.html">로그인/회원가입</a>
+                <a class="auth-link" href="../403motors-mypage/mypage.html">마이페이지</a>
+            </div>
+        </div>
+
+        <div class="header-drop-bg" aria-hidden="true"></div>
+    </header>
+
+    <main class="mypage-wrapper">
+        <div class="mypage-inner">
+            <aside class="mypage-sidebar">
+                <div class="profile-box">
+                    <div class="profile-img">
+                        <img src="images/profile.png" alt="프로필 이미지">
+                    </div>
+                    <p class="user-name"><strong>김철수</strong> 님</p>
+                    <p class="user-email">user@example.com</p>
+                </div>
+                <nav class="mypage-nav">
+                    <ul>
+                        <li class="active"><a href="#tab-info" data-tab="tab-info">회원 정보</a></li>
+                        <li><a href="#tab-password" data-tab="tab-password">비밀번호 변경</a></li>
+                        <li><a href="#tab-withdraw" data-tab="tab-withdraw">회원 탈퇴</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <section class="mypage-content">
+                
+                <div id="tab-info" class="tab-content current">
+                    <div class="content-header">
+                        <h2>회원 정보</h2>
+                        <p>회원님의 소중한 정보를 안전하게 관리하세요.</p>
+                    </div>
+
+                    <form class="edit-form" action="/mypage/update" method="post">
+                        <div class="form-group">
+                            <label for="uid">아이디 <span class="badge">수정불가</span></label>
+                            <input type="text" id="uid" name="userId" value="chulsoo123" readonly class="input-readonly always-readonly">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="uname">이름</label>
+                            <input type="text" id="uname" name="userName" value="김철수" class="input-text" readonly>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="uemail">이메일</label>
+                            <input type="email" id="uemail" name="userEmail" value="user@example.com" class="input-text" readonly>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="uphone">휴대폰 번호</label>
+                            <div class="phone-box">
+                                <select class="input-select" id="phone1" name="phone1" disabled>
+                                    <option value="010">010</option>
+                                    <option value="011">011</option>
+                                    <option value="016">016</option>
+                                </select>
+                                <span>-</span>
+                                <input type="text" id="phone2" name="phone2" value="1234" class="input-text center" readonly>
+                                <span>-</span>
+                                <input type="text" id="phone3" name="phone3" value="5678" class="input-text center" readonly>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="uaddr">주소</label>
+                            <div class="addr-box">
+                                <input type="text" id="zipcode" name="zipcode" value="12345" class="input-text" placeholder="우편번호" readonly>
+                                <button type="button" class="btn-sub hidden-in-view" onclick="alert('다음 주소 API 연결 필요')">우편번호 찾기</button>
+                            </div>
+                            <input type="text" id="addr1" name="addr1" value="경기도 고양시 일산동구" class="input-text full-width" placeholder="기본 주소" readonly>
+                            <input type="text" id="addr2" name="addr2" value="킨텍스로 123 403호" class="input-text full-width" placeholder="상세 주소" readonly>
+                        </div>
+
+                        <div class="form-btn-box">
+                            <button type="button" class="btn-modify">수정</button>
+                            <div class="edit-btn-group" style="display: none;">
+                                <button type="button" class="btn-cancel">취소</button>
+                                <button type="submit" class="btn-submit">수정 완료</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div id="tab-password" class="tab-content">
+                    <div class="content-header">
+                        <h2>비밀번호 변경</h2>
+                        <p>주기적인 비밀번호 변경으로 계정을 보호하세요.</p>
+                    </div>
+
+                    <form class="pw-form" action="/mypage/updatePw" method="post">
+                        <div class="form-group">
+                            <label for="cur-pw">현재 비밀번호</label>
+                            <input type="password" id="cur-pw" name="currentPw" placeholder="현재 비밀번호를 입력해 주세요" class="input-text">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="new-pw">새 비밀번호</label>
+                            <input type="password" id="new-pw" name="newPw" placeholder="새 비밀번호 (영문, 숫자, 특수문자 포함 8~16자)" class="input-text">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cfm-pw">새 비밀번호 확인</label>
+                            <input type="password" id="cfm-pw" name="confirmPw" placeholder="새 비밀번호를 다시 입력해 주세요" class="input-text">
+                        </div>
+
+                        <div class="form-btn-box">
+                            <button type="submit" class="btn-submit">비밀번호 변경</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div id="tab-withdraw" class="tab-content">
+                    <div class="content-header">
+                        <h2>회원 탈퇴</h2>
+                        <p>탈퇴 시 회원님의 모든 정보가 삭제되며 복구할 수 없습니다.</p>
+                    </div>
+
+                    <div class="withdraw-warning">
+                        <h3><span class="ico-warn">!</span> 유의사항</h3>
+                        <ul class="warn-list">
+                            <li>회원 탈퇴 시 보유하고 계신 쿠폰, 포인트, 견적 내역 등 모든 데이터가 즉시 삭제됩니다.</li>
+                            <li>삭제된 데이터는 복구할 수 없으며, 추후 재가입하더라도 연동되지 않습니다.</li>
+                            <li>진행 중인 1:1 문의 내역이 있다면 처리가 불가능할 수 있습니다.</li>
+                        </ul>
+                    </div>
+
+                    <form class="withdraw-form" action="/mypage/withdraw" method="post">
+                        <div class="check-agree">
+                            <input type="checkbox" id="agree-withdraw" name="agreeCheck">
+                            <label for="agree-withdraw">위 내용을 모두 확인하였으며, 이에 동의합니다.</label>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="wd-pw">비밀번호 확인</label>
+                            <input type="password" id="wd-pw" name="withdrawPw" placeholder="본인 확인을 위해 비밀번호를 입력해 주세요" class="input-text">
+                        </div>
+
+                        <div class="form-btn-box">
+                            <button type="button" class="btn-withdraw">회원 탈퇴</button>
+                        </div>
+                    </form>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+        <footer id="footer" class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <nav class="footer-links" aria-label="푸터 링크">
+                    <a href="#">보증 안내</a><span class="sep">|</span>
+                    <a href="#">사이트맵</a><span class="sep">|</span>
+                    <a href="#">이용약관</a><span class="sep">|</span>
+                    <a href="#">저작권 안내</a><span class="sep">|</span>
+                    <a href="#">자동차 교환 및 환불 중재 규정 안내</a><span class="sep">|</span>
+                    <a href="#">하자 재발 통보 안내</a><span class="sep">|</span>
+                    <a href="#" class="is-highlight">개인정보 처리방침</a>
+                </nav>
+
+                <div class="footer-sns" aria-label="SNS">
+                    <a href="#" aria-label="Instagram">
+                        <img src="./images/iconoir_instagram.png" alt="인스타" aria-hidden="true" />
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <img src="./images/mage_facebook.png" alt="페이스북" aria-hidden="true" />
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <img src="./images/arcticons_youtube.png" alt="유튜브" aria-hidden="true" />
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-mid">
+                <p>통신판매업신고번호: 2025-경기일산-7942 <span class="sep">|</span> 대표전화: 1588-0109 <span class="sep">|</span> 이메일:
+                    thejocar@403-motors.co.kr</p>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-logo">
+                    <img src="./images/mainLogo.png" alt="403 MOTORS" />
+                </div>
+                <p class="copyright">© Copyright 2026 403 MOTORS Company.<br />All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="mypage.js"></script>
+</body>
+</html>

@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="./style2.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <title>403 Motors - 메인페이지</title>
+</head>
+
+<body>
+    <header id="header" class="site-header">
+        <div class="header-inner">
+            <h1 class="logo">
+                <a href="../403motors-mainpage/main.html" aria-label="403 MOTORS 홈">
+                    <img src="./images/mainLogo.png" alt="403 MOTORS" />
+                </a>
+            </h1>
+
+            <nav class="gnb" aria-label="메인 메뉴">
+                <ul class="gnb-list">
+                    <li class="gnb-item">
+                        <a href="../403motors-carlistpage/carlist.html" class="gnb-link">모든 차 보기</a>
+                        <ul class="sub-menu">
+                            <li><a href="#">베스트 차량</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#" class="gnb-link">맞춤견적</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-custompage/custom.html">맞춤 견적 받기</a></li>
+                            <li><a href="../403motors-customlist/customlist.html">견적서 목록</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#none" class="gnb-link">구매 가이드</a>
+                        <ul class="sub-menu">
+                            <li><a href="#">구매 절차 안내</a></li>
+                            <li><a href="#">차량 비교 가이드</a></li>
+                            <li><a href="#">유지비 가이드</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="../403motors-eventpage/eventlist.html" class="gnb-link">이벤트</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-eventpage/eventlist.html">진행중 이벤트</a></li>
+                            <li><a href="../403motors-eventpage/eventlist.html">종료된 이벤트</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item is-highlight">
+                        <a href="#none" class="gnb-link">이색기능</a>
+                        <ul class="sub-menu">
+                            <li><a href="../403motors-money/gdon.html">그 돈이면</a></li>
+                            <li><a href="../403motors-structure/tier-result.html">내 차 계급은?</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="gnb-item">
+                        <a href="#none" class="gnb-link">고객지원</a>
+                        <ul class="sub-menu">
+                            <li><a href="#">공지사항</a></li>
+                            <li><a href="#">자주묻는 질문</a></li>
+                            <li><a href="#">1:1 문의</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-auth">
+                <a class="auth-link" href="../403motors-loginsign/login.html">로그인/회원가입</a>
+                <a class="auth-link" href="../403motors-mypage/mypage.html">마이페이지</a>
+            </div>
+        </div>
+
+        <div class="header-drop-bg" aria-hidden="true"></div>
+    </header>
+
+
+    <main id="main">
+        <section id="mainVisual" class="main-visual" aria-label="메인 배너">
+            <div class="main-bg-layer current"></div>
+            <div class="main-bg-layer next"></div>
+            <div class="bg-slide" 
+                data-video="./images/mainfr.mp4"
+                data-sub="FERRARI"
+                data-title="TESTAROSSA">
+            </div>
+            <div class="bg-slide" 
+                data-bg="./images/main_banner6.jpg"
+                data-sub="GENESIS"
+                data-title="Genesis Magma">
+            </div>
+            <div class="bg-slide" 
+                data-bg="./images/main_banner8.jpg"
+                data-sub="Ferrari "
+                data-title="Ferrari Amalfi">
+            </div>
+            <div class="bg-slide"
+                data-bg="./images/main_banner2.png"
+                data-sub="GENESIS"
+                data-title="G80 BLACK">                
+            </div>
+            <div class="bg-slide" 
+                data-bg="./images/main_banner7.jpg"
+                data-sub="Ferrari "
+                data-title="849 Testarossa">
+            </div>
+            <div class="bg-slide"
+                data-bg="./images/main_banner3.jpg"
+                data-sub="TOYOTA"
+                data-title="ALPHARD">
+            </div>
+            <div class="bg-slide"
+                data-bg="./images/main_banner4.png"
+                data-sub="HYUNDAI"
+                data-title="The Grandeur Honor">
+            </div>
+            <div class="bg-slide" 
+                data-bg="./images/main_banner5.png"
+                data-sub="KGM"
+                data-title="MUSSO GRAND STYLE">
+            </div>
+            <div class="bg-slide" 
+                data-bg="./images/main_banner1.png"
+                data-sub="GENESIS"
+                data-title="GV80 COUPE">
+            </div>
+        
+            <div class="main-visual-content">
+                <p class="hero-sub js-hero-text"></p>
+                <h2 class="hero-title js-hero-text"></h2>
+            </div>
+        </section>
+
+
+        <section id="bestCar" class="bestcar">
+            <div class="container-80">
+                <div class="section-head">
+                    <h2>BEST CAR</h2>
+                    <p>TOP 6</p>
+                </div>
+
+                <div class="bestcar-row">
+                    <article class="bestcar-card" data-car="audi">
+                        <a href="../403motors-detailpage/bests.html" class="card-inner">
+                            <span class="card-title is-vertical">AUDI <span class="sub">Q3</span></span>
+                            <img class="card-car audi" src="./images/bast_car_audiQ3.png" alt="AUDI Q3" />
+                        </a>
+                    </article>
+
+                    <article class="bestcar-card" data-car="bmw-m2">
+                        <a href="../403motors-detailpage/bests.html" class="card-inner">
+                            <span class="card-title is-vertical">BMW <span class="sub">M2</span></span>
+                            <img class="card-car" src="./images/bast_car_BMWM2.png" alt="BMW M2" />
+                        </a>
+                    </article>
+
+                    <article class="bestcar-card is-active" data-car="ferrari">
+                        <a href="../403motors-detailpage/bests.html" class="card-inner">
+                            <span class="card-title is-vertical">GTB<br><span class="sub">Ferrari 458</span></span>
+                            <img class="card-car" src="./images/bast_car_GTBferrari458.png" alt="Ferrari 458" />
+                        </a>
+                    </article>
+
+                    <article class="bestcar-card" data-car="bmw-m4">
+                        <a href="../403motors-detailpage/bests.html" class="card-inner">
+                            <span class="card-title is-vertical">BMW <span class="sub">M4</span></span>
+                            <img class="card-car" src="./images/bast_car_BMWM4.png" alt="BMW M4" />
+                        </a>
+                    </article>
+
+                    <article class="bestcar-card" data-car="Benz">
+                        <a href="../403motors-detailpage/bests.html" class="card-inner">
+                            <span class="card-title is-vertical">Mercedes<br/><span class="sub">Benz GLC</span></span>
+                            <img class="card-car" src="./images/bast_car_Mercedes-BenzGLC.png"
+                                alt="Mercedes Benz GLC" />
+                        </a>
+                    </article>
+
+                    <article class="bestcar-card" data-car="G80">
+                        <a href="../403motors-detailpage/bests2.html" class="card-inner">
+                            <span class="card-title is-vertical">GENESIS<br><span class="sub">G80 Black</span></span>
+                            <img class="card-car G80" src="./images/GENESISG80.png" alt="Genesis G80 Black" />
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="customCar" class="customcar" aria-label="맞춤차량">
+            <div class="customcar-overlay">
+                <h2 class="customcar-title">나만의 차 만들기</h2>
+
+                <div class="customcar-actions">
+                    <a class="btn-fill is-primary" href="../403motors-carlistpage/build.html">
+                        <span>견적 보러가기</span>
+                    </a>
+                    <a class="btn-fill is-ghost" href="../403motors-custompage/custom.html">
+                        <span>내가 선호하는 차는?</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="eventBanner" class="eventbanner" aria-label="이벤트 배너">
+            <div class="container-80">
+
+                <div class="eventbanner-viewport">
+                    
+                    <ul class="eventbanner-track">
+                        <li class="eventbanner-slide is-active"
+                            data-bg="./images/event_banner6.jpg"
+                            data-title="THE 403 PICK" 
+                            data-desc="2026 COLLECTION" data-link="../403motors-eventpage/eventlist.html">
+                        </li>
+                        <li class="eventbanner-slide"
+                            data-bg="./images/event_banner1.jpg"
+                            data-title="같은 가격, 다른 클래스" 
+                            data-desc="모델을 입력하고 같은 가격 더 좋은 차를 알아보세요."
+                            data-link="../403motors-eventpage/eventlist.html">
+                        </li>
+                        <li class="eventbanner-slide"
+                            data-bg="./images/event_banner3.jpg"
+                            data-title="체급 업그레이드 특집"
+                            data-desc="한 단계 위로, 더 넓은 선택"
+                            data-link="../403motors-eventpage/eventlist.html">
+                        </li>
+                        <li class="eventbanner-slide"
+                            data-bg="./images/event_banner4.jpg"
+                            data-title="잘나가고 오래가는"
+                            data-desc="403 TIRE SELECTION"
+                            data-link="../403motors-eventpage/eventlist.html">
+                        </li>
+                        <li class="eventbanner-slide"
+                            data-bg="./images/event_banner2.jpg"
+                            data-title="Coming Soon"
+                            data-desc="신차 런칭 위크"
+                            data-link="../403motors-eventpage/eventlist.html">
+                        </li>
+                    </ul>
+
+                    <div class="eventbanner-content">
+                        <h2 class="eventbanner-title"></h2>
+                        <p class="eventbanner-desc"></p>
+                        <a href="../403motors-eventpage/eventlist.css" class="eventbanner-cta">바로가기</a>
+                    </div>
+                </div>
+
+                <div class="eventbanner-pagination">
+                    <button class="dot" aria-label="이벤트 배너 1번"></button>
+                    <button class="dot" aria-label="이벤트 배너 2번"></button>
+                    <button class="dot" aria-label="이벤트 배너 3번"></button>
+                    <button class="dot" aria-label="이벤트 배너 4번"></button>
+                    <button class="dot" aria-label="이벤트 배너 5번"></button>
+                </div>
+
+            </div>
+        </section>
+        <section id="brandPopular" class="brandpopular" aria-label="브랜드 별 인기">
+            <div class="container-80 brandpopular-inner">
+                <h2 class="brandpopular-title">브랜드 별 인기</h2>
+
+                <div class="brandpopular-tabs">
+                    <button class="tab" data-name="KIA" data-sub="움직임의 본질">기아</button>
+                    <button class="tab" data-name="BENZ" data-sub="최고의 기술력">벤츠</button>
+                    <button class="tab" data-name="HYUNDAI" data-sub="새로운 이동의 기준">현대</button>
+                    <button class="tab" data-name="FERRARI" data-sub="레이싱의 감성">페라리</button>
+                    <button class="tab is-active" data-name="AUDI" data-sub="순수한 에너지 체험">아우디</button>
+                    <button class="tab" data-name="GENESIS" data-sub="프리미엄의 정수">제네시스</button>
+                </div>
+
+                <div class="brandpopular-body">
+                    <div class="brandpopular-copy">
+                        <h3 class="brand-name">AUDI</h3>
+                        <div class="brandpopular-line"></div>
+                        <p class="brand-sub">순수한 에너지 체험</p>
+                    </div>
+
+                    <div class="brandpopular-cars">
+                        <button class="nav-btn prev" type="button">‹</button>
+
+                        <div class="cars-viewport">
+                            <ul class="cars-track is-active" data-brand="아우디">
+                                <li class="car-item is-big"><img src="./images/brand_audi1.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_audi4.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_audi3.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_audi2.png" alt=""></li>
+                            </ul>
+
+                            <ul class="cars-track" data-brand="벤츠">
+                                <li class="car-item is-big"><img src="./images/brand_BENZ1.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_BENZ2.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_BENZ3.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_BENZ4.png" alt=""></li>
+                            </ul>
+
+                            <ul class="cars-track" data-brand="현대">
+                                <li class="car-item is-big"><img src="./images/brand_HYUN1.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_HYUN2.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_HYUN3.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_HYUN4.png" alt=""></li>
+                            </ul>
+
+                            <ul class="cars-track" data-brand="기아">
+                                <li class="car-item is-big"><img src="./images/brand_KIA1.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_KIA2.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_KIA3.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_KIA4.png" alt=""></li>
+                            </ul>
+
+                            <ul class="cars-track" data-brand="페라리">
+                                <li class="car-item is-big"><img src="./images/brand_Ferrari1.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_Ferrari2.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_Ferrari3.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_Ferrari4.png" alt=""></li>
+                            </ul>
+
+                            <ul class="cars-track" data-brand="제네시스">
+                                <li class="car-item is-big"><img src="./images/brand_jenesis1.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_jenesis2.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_jenesis3.png" alt=""></li>
+                                <li class="car-item"><img src="./images/brand_jenesis4.png" alt=""></li>
+                            </ul>
+                        </div>
+
+                        <button class="nav-btn next" type="button">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="awards" class="awards" aria-label="THE AWARDS">
+            <div class="awards-bg"></div>
+            <div class="awards-inner">
+                <h2 class="awards-title">THE AWARDS</h2>
+
+                <div class="awards-slider">
+                    <button class="awards-nav prev">‹</button>
+
+                    <div class="awards-viewport">
+                        <ul class="awards-track">
+                            <li class="award-card">
+                                <figure class="award-figure">
+                                    <img src="./images/awards_2.png" alt="">
+                                </figure>
+                                <div class="award-body">
+                                    <p class="award-kicker">카즈닷컴 어워드 2024</p>
+                                    <h3 class="award-head">제네시스 Electrified GV70, 美 카즈닷컴</h3>
+                                    <p class="award-desc">
+                                        GV70 전동화 모델은 우아한 외관과 잘 정돈된 실내, 인상적인 주행성능을 갖춘 전기차로 인정받으며 최고의 고급차 부문을 수상했습니다. 이로써 제네시스는 지난해 G90에 이어 2년 연속 최고의 고급차에 이름을 올렸습니다.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="award-card is-active">
+                                <figure class="award-figure">
+                                    <img src="./images/awards_1.png" alt="">
+                                </figure>
+                                <div class="award-body">
+                                    <p class="award-kicker">레드닷 어워드 2025</p>
+                                    <h3 class="award-head">디자인 콘셉트 분야 3개 본상 수상</h3>
+                                    <p class="award-desc">
+                                        엑스 그란 쿠페, 엑스 그란 컨버터블, 그리고 엑스 그란 이퀘이터가 2025 레드닷 어워드 콘셉트 디자인 부문, 자동차 및 모터사이클
+                                        카테고리에서 제네시스 디자인 철학인 ‘역동적인 우아함’을 극대화한 디자인으로 수상의 영예를 안았습니다.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="award-card">
+                                <figure class="award-figure">
+                                    <img src="./images/awards_3.png" alt="">
+                                </figure>
+                                <div class="award-body">
+                                    <p class="award-kicker">2022 IIHS 톱 세이프티 픽 플러스</p>
+                                    <h3 class="award-head">美 IIHS 충돌 평가서 최고 안전한 럭셔리 브랜드로 등극</h3>
+                                    <p class="award-desc">
+                                        미국 고속도로 안전보험협회(IIHS)가 발표한 충돌 평가에서 제네시스 전 차종이 ‘TSP+ 등급’을 획득했습니다.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="award-card">
+                                <figure class="award-figure">
+                                    <img src="./images/awards_4.png" alt="">
+                                </figure>
+                                <div class="award-body">
+                                    <p class="award-kicker">2023 굿디자인 어워드</p>
+                                    <h3 class="award-head">세계 4대 디자인상 ‘굿디자인 어워드’</h3>
+                                    <p class="award-desc">
+                                        제네시스 최초의 컨버터블 콘셉트인 제네시스 엑스 컨버터블도 운송 부문 수상 명단에 올랐습니다. 
+                                        제네시스 엑스 컨버터블은 지붕이 여닫히는 컨버터블의 특성을 바탕으로 ‘자연환경과 교감하는 운전 경험’을 품격 있고 세련된 디자인으로 표현한 콘셉트 모델입니다. 이번 수상으로 제네시스는 2015년 브랜드 출범 이후 9년 연속으로 ‘굿디자인 어워드’에서 수상하는 영예를 안았습니다. 
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="award-card">
+                                <figure class="award-figure">
+                                    <img src="./images/awards_5.png" alt="">
+                                </figure>
+                                <div class="award-body">
+                                    <p class="award-kicker">레드닷 어워드 2024</p>
+                                    <h3 class="award-head">네오룬 콘셉트, 수송 디자인 분야 본상</h3>
+                                    <p class="award-desc">
+                                        ‘수송 디자인(Cars and Motorcycles)’ 분야에서 초대형 전동화 SUV ‘네오룬 콘셉트(NEOLUN·이하 네오룬)’로 본상을 수상했습니다. 네오룬은 ‘단순함 속의 아름다움’이라는 메시지를 담은 독창적인 디자인으로 고급스러움과 혁신을 동시에 강조하며 제네시스만의 미래 지향적 가치를 보여줍니다.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="award-card">
+                                <figure class="award-figure">
+                                    <img src="./images/awards_6.png" alt="">
+                                </figure>
+                                <div class="award-body">
+                                    <p class="award-kicker">레드닷 어워드 2022</p>
+                                    <h3 class="award-head">제네시스, ‘2022 레드 닷 어워드’에서 4개 부문 수상</h3>
+                                    <p class="award-desc">
+                                        제네시스가 독일 노르트하인 베스트팔린 디자인센터가 주관하는 ‘2022 레드 닷 어워드’에서 총 4개의 디자인상을 수상하였습니다.
+                                    </p>
+                                </div>
+                            </li>
+
+                            <li class="award-card">
+                                <figure class="award-figure">
+                                    <img src="./images/awards_8.png" alt="">
+                                </figure>
+                                <div class="award-body">
+                                    <p class="award-kicker">카 디자인 어워드 2023</p>
+                                    <h3 class="award-head">제네시스 X 컨버터블, ‘올해의 콘셉트카’로 선정</h3>
+                                    <p class="award-desc">
+                                        ‘오토 앤드 디자인’에서 주최하는 ‘카 디자인 어워드 2023’에서 ‘올해의 콘셉트카’로 선정되며 디자인 우수성을 인정받았습니다. 
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="award-card">
+                                <figure class="award-figure">
+                                    <img src="./images/awards_9.png" alt="">
+                                </figure>
+                                <div class="award-body">
+                                    <p class="award-kicker">제이디파워 2022</p>
+                                    <h3 class="award-head">J.D. POWER 신차품질조사 프리미엄 브랜드 1위 달성</h3>
+                                    <p class="award-desc">
+                                        2017년 이후 6년 동안 꾸준히 프리미엄 브랜드 최상위권을 유지한 제네시스가 ‘2022년 신차품질조사’에서 1위를 달성했습니다.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="award-card">
+                                <figure class="award-figure">
+                                    <img src="./images/awards_10.png" alt="">
+                                </figure>
+                                <div class="award-body">
+                                    <p class="award-kicker">2023 모터트렌드 올해의 차®</p>
+                                    <h3 class="award-head">제네시스 G90, 모터트렌드 올해의 차® 선정 (미국 사양 기준)</h3>
+                                    <p class="award-desc">
+                                        세계적으로 권위 있는 자동차 전문지 모터드렌드의 6가지 항목 평가에서 G90가 '2023년 올해의 차(미국 사양 기준)'에 선정되었습니다.
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button class="awards-nav next">›</button>
+                </div>
+
+                <div class="awards-progress">
+                    <span class="seg is-active"></span>
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+
+                    <button class="play">▶</button>
+                    <button class="pause">⏸</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="quickIcons" class="quickicons" aria-label="빠른 메뉴">
+            <div class="container-80 quickicons-inner">
+                <a href="../403motors-custompage/custom.html" class="quickicon">
+                    <div class="icon-img">
+                        <img class="icon-default" src="./images/QUICK_1.png" alt="">
+                        <img class="icon-hover" src="./images/QUICK_1_h.png" alt="">
+                    </div>
+                    <span>견적내기</span>
+                </a>
+                <a href="#none" class="quickicon">
+                    <div class="icon-img">
+                        <img class="icon-default" src="./images/QUICK_2.png" alt="">
+                        <img class="icon-hover" src="./images/QUICK_2_h.png" alt="">
+                    </div>
+                    <span>구매 상담 신청</span>
+                </a>
+                <a href="#none" class="quickicon">
+                    <div class="icon-img">
+                        <img class="icon-default" src="./images/QUICK_3.png" alt="">
+                        <img class="icon-hover" src="./images/QUICK_3_h.png" alt="">
+                    </div>
+                    <span>시승 신청</span>
+                </a>
+                <a href="#none" class="quickicon">
+                    <div class="icon-img">
+                        <img class="icon-default" src="./images/QUICK_4.png" alt="">
+                        <img class="icon-hover" src="./images/QUICK_4_h.png" alt="">
+                    </div>
+                    <span>카탈로그</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <nav class="footer-links" aria-label="푸터 링크">
+                    <a href="#">보증 안내</a><span class="sep">|</span>
+                    <a href="#">사이트맵</a><span class="sep">|</span>
+                    <a href="#">이용약관</a><span class="sep">|</span>
+                    <a href="#">저작권 안내</a><span class="sep">|</span>
+                    <a href="#">자동차 교환 및 환불 중재 규정 안내</a><span class="sep">|</span>
+                    <a href="#">하자 재발 통보 안내</a><span class="sep">|</span>
+                    <a href="#" class="is-highlight">개인정보 처리방침</a>
+                </nav>
+
+                <div class="footer-sns" aria-label="SNS">
+                    <a href="#" aria-label="Instagram">
+                        <img src="./images/iconoir_instagram.png" alt="인스타" aria-hidden="true" />
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <img src="./images/mage_facebook.png" alt="페이스북" aria-hidden="true" />
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <img src="./images/arcticons_youtube.png" alt="유튜브" aria-hidden="true" />
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-mid">
+                <p>통신판매업신고번호: 2025-경기일산-7942 <span class="sep">|</span> 대표전화: 1588-0109 <span class="sep">|</span> 이메일:
+                    thejocar@403-motors.co.kr</p>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-logo">
+                    <img src="./images/mainLogo.png" alt="403 MOTORS" />
+                </div>
+                <p class="copyright">© Copyright 2026 403 MOTORS Company.<br />All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="topBtn" aria-label="상단으로 이동">
+        <img src="./images/TOP_BTN.png" alt="" class="top-default">
+        <img src="./images/TOP_BTN_H.png" alt="" class="top-hover">
+    </button>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
